@@ -1,0 +1,113 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #f7f7f5;
+  --bg-surface: #ffffff;
+  --bg-subtle: #f0f0ec;
+  --border-hairline: #e4e4df;
+  --border-strong: #cfcfc8;
+  --ink-primary: #141413;
+  --ink-secondary: #5a5a55;
+  --ink-muted: #84847e;
+  --accent-positive: #15803d;
+  --accent-positive-bg: #eef7f1;
+  --accent-negative: #b91c1c;
+  --accent-negative-bg: #fdf1f1;
+  --accent-warning: #a16207;
+  --accent-warning-bg: #fcf6e8;
+  --accent-info: #1d4ed8;
+  --accent-info-bg: #eff4fd;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  background-color: var(--bg-canvas);
+  color: var(--ink-primary);
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  -webkit-font-smoothing: antialiased;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Crisp hairline surfaces (Swiss minimalist) */
+.surface {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+}
+
+.surface-subtle {
+  background-color: var(--bg-subtle);
+  border: 1px solid var(--border-hairline);
+}
+
+.input-field {
+  width: 100%;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-strong);
+  border-radius: 0.375rem;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.875rem;
+  color: var(--ink-primary);
+  outline: none;
+  transition: border-color 120ms ease;
+}
+
+.input-field:focus {
+  border-color: var(--ink-primary);
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background-color: var(--ink-primary);
+  color: #ffffff;
+  font-size: 0.875rem;
+  font-weight: 500;
+  padding: 0.5rem 0.95rem;
+  border-radius: 0.375rem;
+  border: 1px solid var(--ink-primary);
+  cursor: pointer;
+  transition: opacity 120ms ease;
+}
+
+.btn-primary:hover:not(:disabled) {
+  opacity: 0.88;
+}
+
+.btn-primary:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background-color: var(--bg-surface);
+  color: var(--ink-primary);
+  font-size: 0.875rem;
+  font-weight: 500;
+  padding: 0.5rem 0.95rem;
+  border-radius: 0.375rem;
+  border: 1px solid var(--border-strong);
+  cursor: pointer;
+  transition: background-color 120ms ease;
+}
+
+.btn-secondary:hover:not(:disabled) {
+  background-color: var(--bg-subtle);
+}
+
+.btn-secondary:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
